@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hafa Nur Jazilah — Arsitek Piksel | Portofolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Titan+One&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="page-public">
+  <!-- 1. Navbar (Floating Pill Header) -->
+  <header class="navbar-wrapper">
+    <nav id="main-navbar" class="navbar-pill" aria-label="Navigasi Utama">
+      <a href="#hero-section" class="navbar-brand">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span>Arsitek Piksel</span>
+      </a>
+
+      <ul class="navbar-links">
+        <li><a href="#pillars-section">Master Craftsman</a></li>
+        <li><a href="#portfolio-section">Galeri Karya</a></li>
+        <li><a href="#manifesto-section">Prinsip Kerja</a></li>
+      </ul>
+
+      <a href="#portfolio-section" class="btn-primary btn-sm">Lihat Karya Pilihan</a>
+    </nav>
+  </header>
+
+  <main id="public-main">
+    <!-- 2. Hero Section (The Stage) -->
+    <section id="hero-section" class="hero-stage">
+      <div class="container hero-stage-inner">
+        <!-- Centered Stack: Floating Badges + 3D Clay Avatar -->
+        <div class="hero-centerpiece">
+          <div class="floating-badge floating-badge--left" aria-hidden="true">
+            <span class="floating-icon">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="3" width="7" height="7" rx="1"></rect>
+                <rect x="14" y="3" width="7" height="7" rx="1"></rect>
+                <rect x="3" y="14" width="7" height="7" rx="1"></rect>
+                <rect x="14" y="14" width="7" height="7" rx="1"></rect>
+              </svg>
+            </span>
+            <span>Pixel Art &amp; Canva</span>
+          </div>
+
+          <!-- 3D Clay-Style Craftsman Mascot SVG -->
+          <div class="hero-avatar-frame clay-surface" aria-hidden="true">
+            <svg class="hero-avatar-svg" viewBox="0 0 180 180" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <!-- Soft Icing Pink Backdrop Glow -->
+              <circle cx="90" cy="92" r="68" fill="#FDF6E7" stroke="#362011" stroke-width="4" />
+              <!-- Barber Pole Accent Stripes on Rim -->
+              <path d="M28 62 C36 42 54 28 74 24" stroke="#D92525" stroke-width="6" stroke-linecap="round" />
+              <path d="M106 24 C126 28 144 42 152 62" stroke="#1E62B5" stroke-width="6" stroke-linecap="round" />
+              <!-- Loaf / Clay Character Head -->
+              <rect x="46" y="42" width="88" height="78" rx="34" fill="#F37021" stroke="#362011" stroke-width="4.5" />
+              <!-- Clay Highlight on Top -->
+              <path d="M64 56 C78 49 102 49 116 56" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" opacity="0.55" />
+              <!-- Face Inner Cream -->
+              <rect x="56" y="60" width="68" height="50" rx="22" fill="#FDF6E7" stroke="#362011" stroke-width="3.5" />
+              <!-- Eyes & Rosy Cheeks -->
+              <circle cx="75" cy="82" r="5.5" fill="#362011" />
+              <circle cx="73.5" cy="80" r="1.8" fill="#FFFFFF" />
+              <circle cx="105" cy="82" r="5.5" fill="#362011" />
+              <circle cx="103.5" cy="80" r="1.8" fill="#FFFFFF" />
+              <ellipse cx="66" cy="91" rx="6" ry="3.5" fill="#F49AC1" />
+              <ellipse cx="114" cy="91" rx="6" ry="3.5" fill="#F49AC1" />
+              <!-- Confident Smile -->
+              <path d="M82 92 C86 98 94 98 98 92" stroke="#362011" stroke-width="3.5" stroke-linecap="round" />
+              <!-- Neat White Shirt & Blue Tie (Bread Character Inspiration) -->
+              <path d="M52 122 C52 114 66 112 90 112 C114 112 128 114 128 122 L134 152 C110 162 70 162 46 152 Z" fill="#FFFFFF" stroke="#362011" stroke-width="4.5" stroke-linejoin="round" />
+              <polygon points="90,114 82,126 90,152 98,126" fill="#1E62B5" stroke="#362011" stroke-width="3" stroke-linejoin="round" />
+              <polygon points="84,112 96,112 93,120 87,120" fill="#D92525" stroke="#362011" stroke-width="2.5" stroke-linejoin="round" />
+            </svg>
+          </div>
+
+          <div class="floating-badge floating-badge--right" aria-hidden="true">
+            <span class="floating-icon floating-icon--blue">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                <ellipse cx="12" cy="5" rx="9" ry="3"></ellipse>
+                <path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"></path>
+                <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"></path>
+              </svg>
+            </span>
+            <span>Backend &amp; Data</span>
+          </div>
+        </div>
+
+        <p id="owner-role" class="hero-role-pill">
+          Arsitek Piksel &mdash; Calon Backend Developer &amp; Data Enthusiast
+        </p>
+
+        <h1 id="owner-name" class="hero-sticker-title">Hafa Nur Jazilah</h1>
+
+        <p id="owner-hook" class="hero-hook">
+          Saya adalah Arsitek Piksel, siswa RPL yang menyukai desain grafis seperti poster Canva dan pixel art.
+          Saya memiliki gaya kerja yang rapi dan detail, serta tertarik mempelajari logika sistem, Backend, dan Data.
+        </p>
+
+        <div id="social-links" class="social-links">
+          <a
+            id="social-github"
+            class="btn-primary"
+            href="https://github.com/havanzcloud-byte"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            GitHub
+          </a>
+          <a
+            id="social-instagram"
+            class="btn-secondary"
+            href="https://www.instagram.com/happaa.nz"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Instagram
+          </a>
+          <a
+            id="social-email"
+            class="btn-secondary"
+            href="mailto:happanzhappaanz@gmail.com"
+          >
+            Mari Berkolaborasi
+          </a>
+        </div>
+      </div>
+
+      <!-- Wave Divider (Hero Mustard -> Creamy Dough) -->
+      <div class="wave-divider" aria-hidden="true">
+        <svg viewBox="0 0 1440 72" preserveAspectRatio="none">
+          <path
+            d="M0,36 C240,76 480,-4 720,36 C960,76 1200,-4 1440,36 L1440,72 L0,72 Z"
+            fill="#FDF6E7"
+          ></path>
+          <path
+            d="M0,36 C240,76 480,-4 720,36 C960,76 1200,-4 1440,36"
+            fill="none"
+            stroke="#362011"
+            stroke-width="4"
+          ></path>
+        </svg>
+      </div>
+    </section>
+
+    <!-- 3. Biografi / "The Master Craftsman" Section (40% / 60% + 3 Pilar) -->
+    <section id="pillars-section" class="section section-cream">
+      <div class="container">
+        <div class="section-header centered-header">
+          <span class="tri-color-tag" aria-hidden="true">
+            <span class="tc-red">THE</span>
+            <span class="tc-white">MASTER</span>
+            <span class="tc-blue">CRAFTSMAN</span>
+          </span>
+          <h2 id="pillars-heading" class="section-title">Halo, saya Hafa &mdash; Merapikan Ide Digital Anda.</h2>
+        </div>
+
+        <div class="craftsman-layout">
+          <!-- Left Column (40%): Milk Carton Aesthetic ID Card -->
+          <aside class="id-card-milk" aria-label="Kartu Identitas Kreator">
+            <div class="milk-card-roof">
+              <span>RPL &bull; WILK ID #01</span>
+            </div>
+            <div class="milk-card-body">
+              <div class="milk-card-badge">ARSITEK PIKSEL</div>
+              <h3 class="milk-card-name">Hafa Nur Jazilah</h3>
+              <p class="milk-card-role">Calon Backend Developer &amp; Data Enthusiast</p>
+
+              <div class="milk-card-pills">
+                <span class="pill-tag pill-tag--blue">Siswa RPL</span>
+                <span class="pill-tag pill-tag--red">Desain Poster Canva</span>
+                <span class="pill-tag pill-tag--pink">Pixel Art</span>
+                <span class="pill-tag pill-tag--yellow">Detail-Oriented</span>
+              </div>
+
+              <div class="milk-card-footer">
+                <span>happanzhappaanz@gmail.com</span>
+              </div>
+            </div>
+          </aside>
+
+          <!-- Right Column (60%): Craftsman Narrative + 3 Pilar Grid -->
+          <div class="craftsman-content">
+            <p class="craftsman-lead">
+              Seperti seorang pengrajin yang teliti merapikan setiap detail sebelum karya disajikan, saya menggabungkan ketertarikan pada logika sistem dan pengolahan data dengan kepekaan visual dalam desain poster Canva serta pixel art.
+            </p>
+
+            <div id="pillars-grid" class="pillars-grid">
+              <article id="pillar-1" class="card pillar-card">
+                <span class="pillar-num pillar-num--blue">01</span>
+                <h3 class="card-title">Pilar 1 &mdash; System Logic &amp; Backend/Data</h3>
+                <p class="card-text">
+                  Tertarik memahami cara kerja sistem, menyusun logika program, mengelola data, dan mempelajari Backend.
+                </p>
+              </article>
+
+              <article id="pillar-2" class="card pillar-card">
+                <span class="pillar-num pillar-num--red">02</span>
+                <h3 class="card-title">Pilar 2 &mdash; Graphic Design &amp; Pixel Art</h3>
+                <p class="card-text">
+                  Menyukai pembuatan poster Canva, perpaduan warna, typography, layout, serta karya pixel art.
+                </p>
+              </article>
+
+              <article id="pillar-3" class="card pillar-card">
+                <span class="pillar-num pillar-num--orange">03</span>
+                <h3 class="card-title">Pilar 3 &mdash; Organized &amp; Detail-Oriented</h3>
+                <p class="card-text">
+                  Menyukai proses kerja yang rapi, terstruktur, dan detail, baik saat membuat desain maupun mengerjakan proyek teknologi.
+                </p>
+              </article>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Classic Barber Pole Divider -->
+    <div class="barber-pole-divider" aria-hidden="true"></div>
+
+    <!-- 4. Showcase Karya / Galeri Konten Dinamis (Read) -->
+    <section id="portfolio-section" class="section section-cream">
+      <div class="container">
+        <div class="section-header centered-header">
+          <span class="tri-color-tag" aria-hidden="true">
+            <span class="tc-red">BARBER</span>
+            <span class="tc-white">CREATIVE</span>
+            <span class="tc-blue">GALLERY</span>
+          </span>
+          <h2 id="portfolio-heading" class="section-title">Creative &amp; Technology Gallery</h2>
+          <p id="portfolio-subtitle" class="section-subtitle">
+            Kumpulan karya desain poster Canva, eksplorasi typography dan warna, pixel art, serta proyek teknologi dan pembelajaran Backend/Data.
+          </p>
+        </div>
+
+        <div id="portfolio-grid" class="portfolio-grid" aria-live="polite"></div>
+        <p id="portfolio-empty" class="empty-state hidden">Belum ada karya yang ditampilkan.</p>
+      </div>
+    </section>
+
+    <!-- 5. Section Penutup / Manifesto -->
+    <section id="manifesto-section" class="manifesto-section">
+      <div class="container">
+        <div class="manifesto-card clay-surface">
+          <span class="manifesto-kicker">PRINSIP KERJA</span>
+          <blockquote id="manifesto-quote" class="manifesto-quote">
+            "Rancang dengan ide, bangun dengan logika, dan sempurnakan dengan ketelitian."
+          </blockquote>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 6. Footer (Closing Credits) -->
+  <footer id="main-footer" class="main-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand-block">
+        <p class="footer-heading">Arsitek Piksel &mdash; Hafa Nur Jazilah</p>
+        <p id="copyright-text" class="footer-copy">&copy; 2026 Hafa Nur Jazilah. Dirancang rapi dengan penuh ketelitian.</p>
+      </div>
+
+      <div class="footer-links">
+        <a href="https://github.com/havanzcloud-byte" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://www.instagram.com/happaa.nz" target="_blank" rel="noopener noreferrer">Instagram</a>
+        <a href="mailto:happanzhappaanz@gmail.com">Email</a>
+        <a id="admin-login-link" class="footer-admin-link" href="admin.html">Admin Login</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Modal Detail Konten -->
+  <div id="detail-modal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div id="modal-backdrop" class="modal-backdrop"></div>
+    <div id="modal-dialog" class="modal-dialog">
+      <button id="close-modal-btn" class="modal-close-btn" type="button" aria-label="Tutup modal">&times;</button>
+      <img id="modal-image" class="modal-image" src="https://placehold.co/600x400" alt="" />
+      <span id="modal-category" class="badge"></span>
+      <h2 id="modal-title" class="modal-title"></h2>
+      <p id="modal-content" class="modal-content"></p>
+    </div>
+  </div>
+
+  <!-- Supabase JS SDK v2 (CDN) -->
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="app.js"></script>
+</body>
+</html>

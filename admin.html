@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Admin Mini CMS — Hafa Nur Jazilah</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Titan+One&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="page-admin">
+  <main id="admin-main" class="container">
+    <!-- Section Login (Tampil jika BELUM login) -->
+    <section id="login-section" class="auth-section">
+      <div class="auth-card">
+        <div class="milk-card-roof auth-card-roof">
+          <span>WORKSHOP ACCESS &bull; MINI CMS</span>
+        </div>
+
+        <div class="auth-card-body">
+          <span class="tri-color-tag tri-color-tag--sm" aria-hidden="true">
+            <span class="tc-red">ADMIN</span>
+            <span class="tc-white">BARBER</span>
+            <span class="tc-blue">LOGIN</span>
+          </span>
+
+          <h1 id="login-heading" class="section-title">Admin Login</h1>
+          <p class="section-subtitle">Masuk untuk mengelola konten Creative &amp; Technology Gallery.</p>
+
+          <form id="login-form" class="form-stack">
+            <div class="form-group">
+              <label for="login-email">Email</label>
+              <input
+                id="login-email"
+                type="email"
+                name="email"
+                placeholder="admin@example.com"
+                required
+                autocomplete="email"
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="login-password">Password</label>
+              <input
+                id="login-password"
+                type="password"
+                name="password"
+                placeholder="Masukkan password"
+                required
+                autocomplete="current-password"
+              />
+            </div>
+
+            <p id="login-error" class="feedback-error hidden" role="alert"></p>
+
+            <button id="login-submit-btn" class="btn-primary" type="submit">Masuk ke Workshop</button>
+          </form>
+
+          <p class="auth-back">
+            <a id="login-back-link" href="index.html">&larr; Kembali ke Portofolio</a>
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Dashboard Mini CMS (Tampil jika SUDAH login) -->
+    <section id="cms-dashboard" class="cms-dashboard hidden">
+      <header id="cms-header" class="navbar-pill cms-header">
+        <div class="cms-header-title">
+          <span class="brand-dot" aria-hidden="true"></span>
+          <div>
+            <h1 id="cms-title" class="cms-title">Dashboard Mini CMS</h1>
+            <p id="cms-subtitle" class="cms-subtitle">Kelola karya dan proyek portofolio Hafa Nur Jazilah.</p>
+          </div>
+        </div>
+        <div class="cms-actions">
+          <a id="back-to-portfolio-link" class="btn-secondary btn-sm" href="index.html">Lihat Portofolio</a>
+          <button id="logout-btn" class="btn-danger btn-sm" type="button">Logout</button>
+        </div>
+      </header>
+
+      <div class="cms-grid">
+        <!-- Form Tambah Konten (Create) -->
+        <section id="add-content-section" class="cms-panel">
+          <span class="tri-color-tag tri-color-tag--sm" aria-hidden="true">
+            <span class="tc-red">BUAT</span>
+            <span class="tc-white">KARYA</span>
+            <span class="tc-blue">BARU</span>
+          </span>
+          <h2 id="add-content-heading" class="section-title">Tambah Konten Baru</h2>
+
+          <form id="add-content-form" class="form-stack card">
+            <div class="form-group">
+              <label for="input-title">Judul Karya / Proyek</label>
+              <input
+                id="input-title"
+                type="text"
+                name="title"
+                placeholder="Contoh: Poster Edukasi Typography Modern"
+                required
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="input-category">Kategori</label>
+              <input
+                id="input-category"
+                type="text"
+                name="category"
+                placeholder="Contoh: Desain Canva, Pixel Art, atau Backend &amp; Data"
+                required
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="input-image-url">URL Gambar (Opsional)</label>
+              <input
+                id="input-image-url"
+                type="url"
+                name="image_url"
+                placeholder="https://... (kosongkan untuk memakai placeholder)"
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="input-summary">Ringkasan Singkat</label>
+              <input
+                id="input-summary"
+                type="text"
+                name="summary"
+                placeholder="Ringkasan 1-2 kalimat untuk tampilan kartu galeri"
+                required
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="input-content">Isi Lengkap</label>
+              <textarea
+                id="input-content"
+                name="content"
+                rows="5"
+                placeholder="Jelaskan ide, proses pengerjaan, logika sistem, atau detail desain..."
+                required
+              ></textarea>
+            </div>
+
+            <p id="form-feedback" class="feedback-success hidden" role="status"></p>
+
+            <button id="add-content-btn" class="btn-primary" type="submit">Simpan Konten</button>
+          </form>
+        </section>
+
+        <!-- Daftar Kelola & Hapus Konten (Read & Delete) -->
+        <section id="manage-content-section" class="cms-panel">
+          <span class="tri-color-tag tri-color-tag--sm" aria-hidden="true">
+            <span class="tc-red">DAFTAR</span>
+            <span class="tc-white">GALERI</span>
+            <span class="tc-blue">AKTIF</span>
+          </span>
+          <h2 id="manage-content-heading" class="section-title">Daftar Konten Tersimpan</h2>
+          <div id="admin-content-list" class="admin-content-list"></div>
+          <p id="admin-empty-state" class="empty-state hidden">Belum ada konten tersimpan.</p>
+        </section>
+      </div>
+    </section>
+  </main>
+
+  <!-- Supabase JS SDK v2 (CDN) -->
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="app.js"></script>
+</body>
+</html>
