@@ -9,7 +9,7 @@ const DUMMY_PORTFOLIOS = [
     summary: 'Eksplorasi layout poster informatif dengan hierarki tipografi yang rapi dan kontras warna yang nyaman dibaca.',
     content:
       'Proyek desain poster ini dibuat menggunakan Canva dengan fokus pada struktur grid yang teratur, pemilihan font sans-serif yang bersih, serta kombinasi warna harmonis. Setiap elemen disusun secara detail agar pesan utama langsung terbaca dalam hitungan detik.',
-    image_url: 'https://placehold.co/600x400?text=Poster+Canva+Typography',
+    image_url: 'public/images/poster-canva.png',
     created_at: '2026-12-10T09:00:00Z',
   },
   {
@@ -19,7 +19,7 @@ const DUMMY_PORTFOLIOS = [
     summary: 'Seri karakter dan ikon bertema retro yang digambar piksel demi piksel dengan palet warna terbatas.',
     content:
       'Karya pixel art ini melatih ketelitian pada skala kanvas kecil (32x32 dan 64x64 piksel). Fokus utamanya adalah menjaga siluet objek tetap jelas, shading konsisten, serta penataan aset agar siap dipakai pada proyek gim atau antarmuka web.',
-    image_url: 'https://placehold.co/600x400?text=Pixel+Art+16-Bit',
+    image_url: 'public/images/pixel-art.png',
     created_at: '2026-12-11T10:30:00Z',
   },
   {
@@ -29,7 +29,7 @@ const DUMMY_PORTFOLIOS = [
     summary: 'Perancangan struktur tabel relasional, alur autentikasi admin, dan pengelolaan data CRUD terstruktur.',
     content:
       'Catatan pembelajaran Backend dan Data mengenai pemodelan entitas portofolio, pemisahan akses publik (Read-only) dan admin terautentikasi (Create & Delete), serta penerapan kebijakan Row Level Security (RLS) untuk keamanan data.',
-    image_url: '',
+    image_url: 'public/images/backend-data.png',
     created_at: '2026-12-12T14:15:00Z',
   },
 ];
@@ -62,7 +62,29 @@ function loadDummyStore() {
       return [...DUMMY_PORTFOLIOS];
     }
     const parsed = JSON.parse(raw);
-    return Array.isArray(parsed) ? parsed : [...DUMMY_PORTFOLIOS];
+    if (!Array.isArray(parsed)) {
+      return [...DUMMY_PORTFOLIOS];
+    }
+
+    const defaultImageById = new Map(
+      DUMMY_PORTFOLIOS.map((item) => [item.id, item.image_url])
+    );
+    let updated = false;
+    const migrated = parsed.map((item) => {
+      const replacement = defaultImageById.get(item.id);
+      const isOldPlaceholder =
+        !item.image_url || item.image_url.startsWith('https://placehold.co/');
+      if (replacement && isOldPlaceholder && item.image_url !== replacement) {
+        updated = true;
+        return { ...item, image_url: replacement };
+      }
+      return item;
+    });
+
+    if (updated) {
+      localStorage.setItem(STORAGE_DATA_KEY, JSON.stringify(migrated));
+    }
+    return migrated;
   } catch (error) {
     return [...DUMMY_PORTFOLIOS];
   }
